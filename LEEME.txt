@@ -1,0 +1,41 @@
+AGROMECANIZA ECUADOR — TIENDA VIRTUAL DE COTIZACIONES
+==================================================
+
+CONTENIDO
+- index.html: estructura de la web.
+- styles.css: diseño adaptable y estilos.
+- app.js: filtros, favoritos, lista de interés, modales y WhatsApp.
+- products.js: datos estructurados de los 12 equipos/familias del catálogo.
+- assets/: imágenes extraídas de las páginas del PDF original.
+
+EJECUTAR EN TU COMPUTADORA
+1. Descomprime el archivo ZIP.
+2. Abre la carpeta "tienda_maquinaria_ecuador".
+3. Haz doble clic en index.html para abrirlo en Chrome, Edge o Firefox.
+4. Para una vista local más estable, puedes usar Visual Studio Code con la extensión Live Server y elegir "Open with Live Server".
+
+CONFIGURAR WHATSAPP
+1. Abre app.js con un editor de texto o Visual Studio Code.
+2. En la primera línea de configuración, busca:
+   const WHATSAPP_NUMBER = "593000000000";
+3. Sustituye el ejemplo por tu número real con código de país, solo números.
+   Ejemplo de formato: 593XXXXXXXXX (no uses +, espacios ni guiones).
+4. Guarda el archivo y vuelve a cargar la página.
+
+PUBLICAR GRATIS EN GITHUB PAGES
+1. Crea una cuenta o inicia sesión en https://github.com
+2. Crea un repositorio nuevo, por ejemplo: agro-mecaniza-ecuador
+3. Sube TODOS los archivos y la carpeta assets, conservando la estructura.
+4. En el repositorio abre Settings > Pages.
+5. En "Build and deployment", selecciona "Deploy from a branch".
+6. Elige la rama main y la carpeta /(root), guarda.
+7. Espera la publicación; GitHub mostrará la dirección pública del sitio.
+
+NOTAS IMPORTANTES
+- Los 12 registros representan las fichas/familias de producto incluidas en el catálogo (páginas 3 a 14).
+- Las fotografías de producto se extrajeron de las páginas correspondientes del PDF.
+- Los precios se muestran como rangos cuando el catálogo presenta un rango. No se inventan precios individuales para cada variante.
+- No se incluyeron especificaciones que el PDF no documenta. La potencia se deja como "Equipo agrícola" cuando no corresponde o no está indicada.
+- No se procesan pagos en línea. La web sirve para guardar equipos y solicitar cotizaciones.
+- El catálogo original incluye información comercial sobre crédito y paquetes integrales, pero no se presenta como promoción activa ni se aplican descuentos en esta web.
+- Verifica con los distribuidores la vigencia de precios, inventario, logística y condiciones antes de publicar el sitio comercialmente.
